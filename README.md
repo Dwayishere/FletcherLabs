@@ -1,6 +1,4 @@
 # FletcherLabs
-Open-source automation tools, AI-assisted workflows, and practical cybersecurity utilities.
-# FletcherLabs
 
 Open-source automation tools, AI-assisted workflows, and practical cybersecurity utilities.
 
@@ -8,11 +6,11 @@ Open-source automation tools, AI-assisted workflows, and practical cybersecurity
 
 ### File Integrity Checker
 
-A lightweight Python command-line utility that calculates SHA-256 file hashes to help users verify file integrity.
+A lightweight Python command-line utility that calculates SHA-256 file hashes to help users check file integrity.
 
 **Features**
 - SHA-256 hash generation.
-- File integrity verification support through hash comparison.
+- File integrity checking through manual hash comparison.
 - Command-line interface.
 - No external dependencies required.
 
@@ -30,7 +28,7 @@ python file_integrity_checker.py example.txt
 
 The program displays the SHA-256 hash of the specified file.
 
-Compare the resulting hash against a previously recorded trusted hash to identify potential modifications.
+To check whether a file has changed, compare its current hash against a previously recorded trusted hash.
 
 ## Purpose
 
@@ -38,4 +36,4 @@ FletcherLabs aims to develop accessible, practical tools for automation, softwar
 
 ## License
 
-MIT License (to be added).
+MIT License (planned).
